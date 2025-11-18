@@ -38,7 +38,12 @@ O projeto consiste em um único arquivo `index.html` que contém:
 
 Como este é um projeto front-end simples, basta abrir o arquivo `index.html` em qualquer navegador web moderno. Não há necessidade de um servidor ou processo de build.
 
+## 🔖 Layout
 
+<div align="center">
+    <a target="_blank" href="#">
+      <img width="74.8%" src="https://github.com/user-attachments/assets/62eb6014-c68e-42cd-9faa-da57baa1e2a3" alt="READ ME Compra Preset Mainstage"></a>
+</div>
 
 ## 👨🏻‍💻 Desenvolvedor:
 
